@@ -1,15 +1,15 @@
-# Benchmarks — Before and After Optimization
+﻿# Benchmarks â€” Before and After Optimization
 
-**GitHub**: https://github.com/multiagent101/llm-inference-engineering/tree/main/benchmarks
+**GitHub**: https://github.com/kylancholt/llm-inference-engineering/tree/main/benchmarks
 
 This directory contains the benchmark script that measures real cost and latency improvements from applying the techniques in the book.
 
 ## What the benchmark measures
 
 **Scenario**: customer support system running 10,000 queries/day with realistic traffic mix:
-- 60% simple queries (FAQ, greetings) — avg 50 tokens input, 100 output
-- 30% medium queries (technical issues) — avg 300 tokens input, 300 output
-- 10% complex queries (advanced troubleshooting) — avg 800 tokens input, 500 output
+- 60% simple queries (FAQ, greetings) â€” avg 50 tokens input, 100 output
+- 30% medium queries (technical issues) â€” avg 300 tokens input, 300 output
+- 10% complex queries (advanced troubleshooting) â€” avg 800 tokens input, 500 output
 
 **Before optimization**: claude-sonnet-4-5 for all queries, no caching, serial requests
 

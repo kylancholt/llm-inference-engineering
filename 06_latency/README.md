@@ -1,12 +1,12 @@
-# Chapter 6 — Latency Anatomy: TTFT, Throughput and Perceived Speed
+﻿# Chapter 6 â€” Latency Anatomy: TTFT, Throughput and Perceived Speed
 
-**GitHub**: https://github.com/multiagent101/llm-inference-engineering/tree/main/06_latency
+**GitHub**: https://github.com/kylancholt/llm-inference-engineering/tree/main/06_latency
 
 Your p50 latency is acceptable. Your p99 is what users complain about. This chapter gives you the tools to measure, monitor and improve both.
 
-- **latency_profiler.py** — Collects latency measurements and computes p50, p75, p90, p95, p99, p99.9 percentiles with histogram visualization.
-- **streaming_handler.py** — Manages streaming responses with TTFT measurement, per-token callbacks and perceived speed scoring.
-- **sla_monitor.py** — Monitors SLA compliance in real time. Alerts when p99 exceeds configured thresholds. Saves violation history.
+- **latency_profiler.py** â€” Collects latency measurements and computes p50, p75, p90, p95, p99, p99.9 percentiles with histogram visualization.
+- **streaming_handler.py** â€” Manages streaming responses with TTFT measurement, per-token callbacks and perceived speed scoring.
+- **sla_monitor.py** â€” Monitors SLA compliance in real time. Alerts when p99 exceeds configured thresholds. Saves violation history.
 
 ## Real benchmarks from this chapter
 - TTFT measured: 2,409ms (claude-haiku-4-5, streaming)

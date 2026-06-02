@@ -1,13 +1,13 @@
-# Chapter 1 — Anatomy of an LLM Inference Request
+﻿# Chapter 1 â€” Anatomy of an LLM Inference Request
 
-**GitHub**: https://github.com/multiagent101/llm-inference-engineering/tree/main/01_anatomy
+**GitHub**: https://github.com/kylancholt/llm-inference-engineering/tree/main/01_anatomy
 
 Before you optimize anything, you need to know exactly where your time and money go.
 
 This chapter provides two production-ready modules:
 
-- **inference_profiler.py** — Measures real TTFT, inter-token latency, total latency, token count and cost for every API call using streaming. Results are saved to `profile_results.json`.
-- **cost_estimator.py** — Estimates the cost of a prompt before sending it, across all configured models. Shows you which model is cheapest for your specific input.
+- **inference_profiler.py** â€” Measures real TTFT, inter-token latency, total latency, token count and cost for every API call using streaming. Results are saved to `profile_results.json`.
+- **cost_estimator.py** â€” Estimates the cost of a prompt before sending it, across all configured models. Shows you which model is cheapest for your specific input.
 
 ## Real benchmarks from this chapter
 - TTFT measured: 2,409ms
